@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff4b5c, #ff758c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    animation: slideIn 1s ease;
+}
+
+h1 {
+    color: #ff2e63;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff2e63;
+}
+
+.sos-btn {
+    width: 120px;
+    height: 120px;
+    background: #ff2e63;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+    box-shadow: 0 0 0 rgba(255,46,99, 0.7);
+}
+
+.sos-btn:hover {
+    background: #e6004c;
+}
+
+#status {
+    margin-top: 20px;
+    font-weight: bold;
+    color: green;
+}
+
+/* Animations */
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255,46,99, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 25px rgba(255,46,99, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255,46,99, 0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
